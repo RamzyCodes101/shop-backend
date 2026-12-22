@@ -48,3 +48,12 @@ function formatPrice(cents) {
 console.log(formatPrice(1275))
 console.log(formatPrice(450))
 console.log(formatPrice(products[1].priceCents))
+
+for (const item of products) {
+    console.log(item.name + ' - ' + formatPrice(item.priceCents))
+    if(item.inStock) {
+        console.log("Instock")
+    } else {
+        console.log("sold out")
+    }
+}
