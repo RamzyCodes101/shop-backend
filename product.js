@@ -1,0 +1,49 @@
+const shopName = "Salma's"
+let itemSold = 0
+
+itemSold = itemSold + 1
+
+console.log(shopName)
+console.log(itemSold)
+
+const product = {
+    id : 1,
+    name : "Creed Rice 5kg",
+    priceCents :  1275,
+    inStock : true
+}
+
+console.log(product.name)
+console.log(product.priceCents / 100)
+
+const products = [
+    { 
+        id: 1,
+        name: 'Creed Rice 5kg',
+        priceCents: 1275,
+        inStock: true  
+    }, 
+    {
+        id: 2,
+        name: 'Frytol Oil',
+        priceCents: 450,
+        inStock: false
+    },
+    {
+        id: 3,
+        name: 'Sugar 0.5kg',
+        priceCents: 10,
+        inStock: true
+    }
+]
+
+console.log(products.length)
+console.log(products[0].name)
+console.log(products[2].priceCents)
+
+function formatPrice(cents) {
+    return '$' + (cents / 100).toFixed(2)
+}
+
+console.log(formatPrice(1275))
+console.log(formatPrice(450))
