@@ -56,3 +56,15 @@ for (const item of products) {
         console.log(`${item.name} - ${(formatPrice(item.priceCents))} - sold out`)
     }
 }
+
+const inStockProducts = []
+
+for(let i = 0; i < products.length; i++) {
+    if(products[i].inStock === true){
+        inStockProducts.push(products[i])
+    } 
+}
+
+console.log(inStockProducts.length)
+console.log(inStockProducts)
+
