@@ -76,3 +76,14 @@ console.log(soldOutProducts)
 const inStockProducts2 = products.filter((item) => item.inStock === true)
 console.log(inStockProducts2.length)
 console.log(inStockProducts2)
+
+const rice = products.find((item) => item.name === "Creed Rice 5kg")
+console.log(rice)
+console.log(formatPrice(rice.priceCents))
+
+const productTwo = products.find((item) => item.id === 2)
+console.log(productTwo.name)
+console.log(formatPrice(productTwo.priceCents))
+
+const productNine = products.find((item) => item.id === 99)
+console.log(productNine)
