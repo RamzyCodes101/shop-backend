@@ -87,3 +87,29 @@ console.log(formatPrice(productTwo.priceCents))
 
 const productNine = products.find((item) => item.id === 99)
 console.log(productNine)
+
+function getProductByName(name){
+    const found = products.find((item) => item.name === name)
+
+    if (found === undefined) {
+        return "Product not found"
+    }
+
+    return found
+}
+
+console.log(getProductByName("Sugar 0.5kg"))
+console.log(getProductByName("Milk"))
+
+function getProductById(id){
+    const findId = products.find((item) => item.id === id)
+
+    if (findId === "undefined") {
+        return "Product id not found"
+    }
+
+    return findId
+}
+
+console.log(getProductById(2))
+console.log(getProductById(99))
