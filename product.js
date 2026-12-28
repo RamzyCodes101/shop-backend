@@ -68,3 +68,11 @@ for(let i = 0; i < products.length; i++) {
 console.log(inStockProducts.length)
 console.log(inStockProducts)
 
+const soldOutProducts = products.filter((item) => item.inStock === false)
+
+console.log(soldOutProducts.length)
+console.log(soldOutProducts)
+
+const soldOutProducts2 = products.filter((item) => item.inStock === true)
+console.log(soldOutProducts2.length)
+console.log(soldOutProducts2)
