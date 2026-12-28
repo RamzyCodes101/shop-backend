@@ -102,13 +102,13 @@ console.log(getProductByName("Sugar 0.5kg"))
 console.log(getProductByName("Milk"))
 
 function getProductById(id){
-    const findId = products.find((item) => item.id === id)
+    const found = products.find((item) => item.id === id)
 
-    if (findId === "undefined") {
+    if (found === undefined) {
         return "Product id not found"
     }
 
-    return findId
+    return found
 }
 
 console.log(getProductById(2))
